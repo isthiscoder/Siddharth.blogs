@@ -33,6 +33,9 @@ social:
 url: "https://isidd.com"
 baseurl: ""
 
+# Year shown in the footer on every page (© 2027 Siddharth Singh)
+copyright_year: 2027
+
 # ─────────────────────────────────────────────
 #  Build settings — you can leave these alone
 # ─────────────────────────────────────────────
